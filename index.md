@@ -9,7 +9,7 @@ summary: "Jetzt beginnt die Schule. Und mancher fragt sich: Was, wenn ich nicht 
 source: pfarrplaner
 source_id: "102@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Andere gibt's schon genug\"."
-audio: audio.mp3
+audio: andere-gibts-schon-genug.mp3
 audio_duration: "7:29"
 legacy_id: 102
 events:
